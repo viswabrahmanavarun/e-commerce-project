@@ -1,0 +1,9 @@
+.nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #333;
+}
+.nav a {
+  color: white;
+}

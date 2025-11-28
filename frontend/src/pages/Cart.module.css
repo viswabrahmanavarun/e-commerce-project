@@ -1,0 +1,70 @@
+/* Cart.module.css */
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.link {
+  color: blue;
+  text-decoration: underline;
+}
+
+.cartItem {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cartImage {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.cartDetails h3 {
+  margin: 0 0 5px 0;
+}
+
+.summary {
+  border-top: 2px solid #ddd;
+  padding-top: 20px;
+  text-align: right;
+  margin-bottom: 30px;
+}
+
+.payment {
+  text-align: center;
+}
+
+.paymentMethods {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.paymentOption {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  width: 150px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.emptyCart {
+  text-align: center;
+}

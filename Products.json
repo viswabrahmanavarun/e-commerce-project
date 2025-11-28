@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "68d3a3c66c06cd8368eb9f43",
+    "name": "Iphone 15",
+    "price": 79999,
+    "description": "Latest Apple smartphone with A17 chip",
+    "brand": "Apple",
+    "countInStock": 10,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTBYC_7qt9XRrcsg72u1e_hPaKIF3poZw4cK0u_UOfkooxoMbvNxp7TwLkeOBkPBKkUSnGUb-yraUSAbDo_FgeYp05GIP3yGDSiSfLp_ValDo3ynQL3XPhheQ",
+    "createdAt": "2025-09-24T07:54:46.945Z",
+    "updatedAt": "2025-09-24T07:54:46.945Z",
+    "__v": 0
+  },
+  {
+    "_id": "68d3a4f06c06cd8368eb9f4d",
+    "name": "Samsumg S25",
+    "price": 72999,
+    "description": "Now with SnapDragon Proccesor ",
+    "brand": "Samsung",
+    "countInStock": 6,
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSCmgIlSIVswOHlULTM5HLMXe9kNPhIlWfQooUHYMYBY_4VKpE8j6ITjuqpd14mGxcXj2WLQGLiQO8YepM1nLiKS6-68mC5769pS2iTlAiwTnUbPXM-WJoA3w",
+    "createdAt": "2025-09-24T07:59:44.228Z",
+    "updatedAt": "2025-09-24T07:59:44.228Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD002",
+    "name": "iPhone 16 Pro Max",
+    "price": 169999,
+    "description": "Latest Apple smartphone with A18 chip",
+    "brand": "Apple",
+    "countInStock": 2,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRJou91bpn3A4LDrcxgM3_jh17Wam8gTHVCYQO6_zOWeMb9ywwTvlUZGVQT1-ktuUdaOKJ3h10tnT3eM0UOB94Tti2scAXRHCR_wAiEcHnTTnBWzC2DNOuZ",
+    "createdAt": "2025-09-24T08:10:59.694Z",
+    "updatedAt": "2025-09-24T08:10:59.694Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD001",
+    "name": "Shirt",
+    "price": 600,
+    "description": "Good Cloth and Comfortable",
+    "brand": "Us Polo",
+    "countInStock": 12,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ_K3TgzwY3vJwwxs__ZwIk7jVbJlFpdbxKAo2qcCN5P7Hr2kanpES4v9H1z9KLIIDYB-tftdnEILhQK2DU0aZGXMT5QjHuuGu9TfMSZsHfdHDb4lGfy7fE",
+    "createdAt": "2025-09-24T08:17:08.317Z",
+    "updatedAt": "2025-09-24T08:17:08.317Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD003",
+    "name": "t-Shirt",
+    "price": 1300,
+    "description": "Good Cloth and Comfortable",
+    "brand": "Peter England",
+    "countInStock": 9,
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTZSRAfXElG3EoigqgQ14cNPPGYC7IoWK96IrHzdUR_w3HitVPwn0AWxdeLIqDiWs5muQpRfTGOV1WkvDgogvgQxR82G-qvFH5C1HRvnbz8AWF8UJuzLFVe",
+    "createdAt": "2025-09-24T08:18:46.558Z",
+    "updatedAt": "2025-09-24T08:18:46.558Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD004",
+    "name": "Analog Watch",
+    "price": 2100,
+    "description": "Leather Strap Watch",
+    "brand": "Titan",
+    "countInStock": 9,
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQipoiitLuzaFhFZrulOI2LQf28jCrK-dSpJsRCNzDZ8CXfoLpG1nWV0A3N8-zNFb6Ffae3HNkWs9DFxHDshwkf1j3-0yB5nmHLLQlN6PF-",
+    "createdAt": "2025-09-24T08:23:43.664Z",
+    "updatedAt": "2025-09-24T08:23:43.664Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD005",
+    "name": "Jeans",
+    "price": 2200,
+    "description": "",
+    "brand": "Wrangler For Men",
+    "countInStock": 3,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS5J6q23qo7VHL5Bq6jjXbJbiK9a82SBt5BBkBam01uPPeBwWZAxaWwlAJrSQBIvLAb0gHbCQn1l42Xx5SHUUBOuI1Z-nhoa7gLfA8B2KozdaH2IPYDEhQtIw",
+    "createdAt": "2025-09-24T08:25:52.314Z",
+    "updatedAt": "2025-09-24T08:25:52.314Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD006",
+    "name": "kurthis",
+    "price": 1200,
+    "description": "blocks of India Women's Hand Printed Short Kurti",
+    "brand": "Max",
+    "countInStock": 1,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSm8GmBBtrohtoi-Mhzr-FJmaHsON2SO00b_pCMGuzjbWMr_kX-YbKktv08JQcmV0Ax-s1vd54YhN3JXaRoYZDfmc0weHL7x-40a6YcgaSpsp-Tn_ISfKPGAw",
+    "createdAt": "2025-09-24T08:34:15.761Z",
+    "updatedAt": "2025-09-24T08:34:15.761Z",
+    "__v": 0
+  },
+  {
+    "_id": "PROD009",
+    "name": "kurthis",
+    "price": 1200,
+    "description": "blocks of India Women's Hand Printed Short Kurti",
+    "brand": "Max",
+    "countInStock": 1,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSm8GmBBtrohtoi-Mhzr-FJmaHsON2SO00b_pCMGuzjbWMr_kX-YbKktv08JQcmV0Ax-s1vd54YhN3JXaRoYZDfmc0weHL7x-40a6YcgaSpsp-Tn_ISfKPGAw",
+    "createdAt": "2025-09-24T13:41:24.495Z",
+    "updatedAt": "2025-09-24T13:41:24.495Z",
+    "__v": 0
+  },
+  {
+    "_id": "01201",
+    "name": "Iphone 15",
+    "price": 79999,
+    "description": "Latest Apple smartphone with A17 chip",
+    "brand": "Apple",
+    "countInStock": 10,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTBYC_7qt9XRrcsg72u1e_hPaKIF3poZw4cK0u_UOfkooxoMbvNxp7TwLkeOBkPBKkUSnGUb-yraUSAbDo_FgeYp05GIP3yGDSiSfLp_ValDo3ynQL3XPhheQ",
+    "createdAt": "2025-09-24T14:02:13.827Z",
+    "updatedAt": "2025-09-24T14:02:13.827Z",
+    "__v": 0
+  }
+]
